@@ -1,0 +1,44 @@
+.venv/
+__pycache__/
+*.pyc
+.env
+data/chroma/
+data/cofound.db
+logs/
+node_modules/
+dist/
+# CoFound backend local data and generated files
+backend/data/chroma/
+backend/data/cofound.db
+backend/results/
+backend/logs/
+
+# Backup folders and ZIP archives
+backend_backup*/
+*.zip
+
+# Python environment
+venv/
+env/
+
+# IDE
+.idea/
+
+# Environment secrets
+.env.*
+!.env.example
+
+# Temporary files
+*.log
+.DS_Store
+# Test cache
+.pytest_cache/
+**/.pytest_cache/
+
+# Explicit backend secrets and environment
+backend/.env
+backend/.env.*
+!backend/.env.example
+# Raw research documents and datasets
+backend/data/raw/
+

@@ -1,0 +1,13 @@
+fastapi
+uvicorn[standard]
+pydantic>=2
+requests
+python-dotenv
+chromadb
+langgraph
+networkx
+scikit-learn
+scipy
+pandas
+pytest
+pdoc
